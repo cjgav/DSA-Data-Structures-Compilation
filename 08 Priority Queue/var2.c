@@ -19,14 +19,13 @@ int main()
     initialize(&PQ);
 
     enqueue(&PQ, 10);
-    enqueue(&PQ, 5); // 5 is smaller, so it bubbles to top
+    enqueue(&PQ, 5);
     enqueue(&PQ, 20);
-    enqueue(&PQ, 2); // 2 is smallest, becomes new root
-
+    enqueue(&PQ, 2);
     printf("Priority Queue (Min Heap):\n");
     display(PQ);
 
-    printf("Dequeued Min: %d\n", dequeue(&PQ)); // Should return 2
+    printf("Dequeued Min: %d\n", dequeue(&PQ));
 
     printf("After Dequeue:\n");
     display(PQ);

@@ -25,14 +25,13 @@ int main()
     PriorityQueue PQ;
     initialize(&PQ);
 
-    enqueue(&PQ, 10, 2); // Priority 2
-    enqueue(&PQ, 20, 1); // Priority 1 (Higher importance)
-    enqueue(&PQ, 30, 3); // Priority 3
-
+    enqueue(&PQ, 10, 2);
+    enqueue(&PQ, 20, 1);
+    enqueue(&PQ, 30, 3);
     printf("Priority Queue (Linked List):\n");
     display(&PQ);
 
-    printf("Dequeued: %d\n", dequeue(&PQ)); // Should remove 20 (Priority 1)
+    printf("Dequeued: %d\n", dequeue(&PQ));
 
     printf("After Dequeue:\n");
     display(&PQ);
