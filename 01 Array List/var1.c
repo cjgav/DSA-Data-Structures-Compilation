@@ -18,6 +18,20 @@ int locate(List L, int data);
 List insertSorted(List L, int data);
 void display(List L);
 
+int main()
+{
+    L = initialize(L);
+    L = insertPos(L, 5, 0);
+    L = insertPos(L, 10, 1);
+    L = insertSorted(L, 7);
+    display(L);
+    int pos = locate(L, 10);
+    printf("Element 10 found at position: %d\n", pos);
+    L = deletePos(L, 1);
+    display(L);
+    return 0;
+}
+
 List initialize(List L)
 {
     L.count = 0;
